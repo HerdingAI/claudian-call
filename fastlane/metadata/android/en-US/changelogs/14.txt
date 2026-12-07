@@ -1,0 +1,3 @@
+- Added non-interrupting turn queue so follow-up voice utterances queue cleanly without aborting active turns.
+- Updated voice capture defaults (vadSilenceMs 1800ms, bargeIn off) with prefs migration v2.
+- Added 3-frame speech-onset debounce and extracted pure SseParser and PrefsMigration helpers with JVM unit tests.

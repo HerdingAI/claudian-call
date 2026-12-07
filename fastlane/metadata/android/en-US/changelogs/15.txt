@@ -1,0 +1,3 @@
+- Added Android Keystore-encrypted auth token storage, pairing confirmation dialog, and SHA-256 APK verification.
+- Switched streaming to background jobs with Last-Event-ID SSE reconnect and spoken permission approvals (yes/no).
+- Lowered minSpeechMs to 200ms (prefs migration v3) and added Android TextToSpeech fallback when bridge TTS is unavailable.
